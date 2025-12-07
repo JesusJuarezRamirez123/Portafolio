@@ -1,0 +1,125 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* Eliminado background-color: #f0f0f0; para que las clases de fondo tomen efecto */
+    margin: 0;
+    transition: background-color 0.5s ease;
+}
+
+.main-container {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.contenedor-botones-artista {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.boton-artista {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 3px solid transparent;
+    cursor: pointer;
+    padding: 0;
+    overflow: hidden;
+    background-color: #ccc;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: border-color 0.3s;
+}
+
+.boton-artista img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.boton-artista:hover {
+    border-color: #333;
+}
+
+.contenedor-reproductores {
+    position: relative;
+    width: 300px;
+    height: 400px; 
+}
+
+.caja-reproductor {
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    transition: opacity 0.3s, transform 0.3s;
+    /* Color de texto por defecto para los reproductores que no tienen fondo */
+    color: #020202;
+    background-color: white;
+}
+
+.oculto {
+    opacity: 0;
+    pointer-events: none;
+    transform: translateX(10px);
+}
+
+.visible {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateX(0);
+}
+
+.title {
+    margin: 5px 0;
+    /* Color de texto se hereda del body o del .caja-reproductor */
+    color: inherit;
+}
+
+.artista{
+    text-align: center;
+    width: 100%;
+}
+
+.artista img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.controls-container {
+    margin-top: 20px;
+}
+
+.botones {
+    display: flex;
+    justify-content: space-around;
+}
+
+.control-btn {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+   
+    color: inherit;
+}
+
+
+.fondo-ivan {
+    background-color: #000033; 
+    color: white;
+}
+
+.fondo-cachirula {
+    background-color: #1a1a1a; 
+    color: white; 
+}

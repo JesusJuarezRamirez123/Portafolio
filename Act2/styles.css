@@ -1,0 +1,17 @@
+.tabla-multiplicar {
+    background-color: #676b6e;
+    color: #aca5a5;
+    font-size: 20px;
+
+
+
+}
+
+.tabla-multiplicar td{
+    padding: 8px;
+    text-align: center;
+}
+
+.tabla-multiplicar tr:nth-child(even) {
+    background-color: #f2f2f2;
+}

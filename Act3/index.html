@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compra de Productos</title>
+    <script type="text/javascript" src="script.js"></script>
+    <link rel="stylesheet" type="text/css" href="sytles.css">
+</head>
+<body id="body">
+    <h1>Orden de Venta</h1>
+    <h2>Producto: </h2>
+    <select id="producto" name="producto" onchange="actualizarPrecio()">
+        <option value="">Seleccione...</option>
+        <option value="producto1" data-precio="100">Manzana</option>
+        <option value="producto2" data-precio="80">Banana</option>
+        <option value="producto3" data-precio="90">Naranja</option>
+        <option value="producto4" data-precio="120">Uva</option>
+        <option value="producto5" data-precio="110">Mango</option>
+        <option value="producto6" data-precio="70">Pera</option>
+    </select>
+    <h2>Precio: </h2>
+    <input type="text" id="precio" disabled>
+
+    <h2>Cantidad: </h2>
+    <input type="number" id="cantidad" min="1" value="1" onchange="calcularTotal()">
+    <h2>Total: </h2>
+    <input type="text" id="total" disabled>
+    <button onclick="agregarProducto();">agregar</button>
+</body>
+</html>
